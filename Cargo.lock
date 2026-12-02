@@ -1660,7 +1660,7 @@ dependencies = [
 
 [[package]]
 name = "egui_dnd"
-version = "0.18.0"
+version = "0.19.0"
 dependencies = [
  "color-hex",
  "eframe",

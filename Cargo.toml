@@ -68,7 +68,7 @@ exclude = ["crates/egui_taffy"]
 resolver = "2"
 
 [workspace.dependencies]
-egui_dnd = { path = "./crates/egui_dnd", version = "0.18.0" }
+egui_dnd = { path = "./crates/egui_dnd", version = "0.19.0" }
 egui_animation = { path = "./crates/egui_animation", version = "0.14.0" }
 hello_egui_utils = { path = "./crates/hello_egui_utils", version = "0.14.0" }
 hello_egui_utils_dev = { path = "./crates/hello_egui_utils_dev", version = "0.6.0" }
