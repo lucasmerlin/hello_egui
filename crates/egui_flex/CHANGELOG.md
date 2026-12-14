@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.9.1
+## 0.10.0
 
 - Update to egui 0.38 ([#113](https://github.com/lucasmerlin/hello_egui/pull/113))
 

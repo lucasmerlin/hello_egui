@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.11.1
+## 0.12.0
 
-- update Cargo.toml dependencies
+- Update egui to 0.38
 
 ## 0.11.0
 

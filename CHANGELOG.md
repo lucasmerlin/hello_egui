@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.14.1
+## 0.15.0
 
 - Fix release-plz after the egui 0.38 update ([#115](https://github.com/lucasmerlin/hello_egui/pull/115))
 - Release egui_dnd 0.19.0, egui_animation 0.15.0, hello_egui_utils 0.15.0 ([#114](https://github.com/lucasmerlin/hello_egui/pull/114))
