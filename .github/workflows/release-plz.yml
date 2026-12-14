@@ -5,6 +5,13 @@ on:
     branches:
       - main
 
+env:
+  # Use stable, not the MSRV toolchain from rust-toolchain.toml.
+  # cargo-semver-checks and `cargo publish` resolve the dependencies without our
+  # Cargo.lock, so they get the newest versions. Those can need a newer rustc
+  # than our MSRV (e.g. parlance 0.1.2 needs 1.96 while we pin 1.95).
+  RUSTUP_TOOLCHAIN: stable
+
 jobs:
   # Release unpublished packages.
   release-plz-release:
