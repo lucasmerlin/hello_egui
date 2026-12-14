@@ -290,7 +290,7 @@ impl EguiWebView {
     pub fn screenshot_ui(&mut self, ui: &mut Ui) {
         if let Some(img) = self.current_image.as_ref() {
             Image::new(img)
-                .fit_to_exact_size(img.size_vec2() / ui.ctx().pixels_per_point())
+                .fit_to_exact_size(img.resolution_vec2() / ui.ctx().pixels_per_point())
                 .ui(ui);
         }
     }
