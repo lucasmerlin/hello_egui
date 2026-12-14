@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Egui DnD Example</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+<script type="module">
+import init, * as bindings from '/hello_egui/fancy-example-1ce91efcb0481bcb.js';
+
+const wasm = await init({ module_or_path: '/hello_egui/fancy-example-1ddf939706775184_bg.wasm' });
+
+
+window.wasmBindings = bindings;
+
+
+dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
+
+</script>
+    <base href="/test">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body, #canvas {
+            width: 100% !important;
+            height: 100% !important;
+        }
+    </style>
+<link rel="modulepreload" href="/hello_egui/fancy-example-1ce91efcb0481bcb.js" crossorigin="anonymous" integrity="sha384-7dhZf7kk2oZEGfNZkNPUl3IlZkwygSLGXFWeGUNfEs6w/dLINS4wX+gV+0h6kYPk"><link rel="preload" href="/hello_egui/fancy-example-1ddf939706775184_bg.wasm" crossorigin="anonymous" integrity="sha384-7SHhcTR8xCY9GVHRCOTHdq1RN3aER92rAc+uBWgtyeRTa9mqS6K79RepojeUqx//" as="fetch" type="application/wasm"></head>
+<body>
+<canvas id="canvas"></canvas>
+</body>
+</html>
