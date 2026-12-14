@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.15.0
+
+- Update egui to 0.38 ([#113](https://github.com/lucasmerlin/hello_egui/pull/113))
+
 ## 0.14.0
 
 - Fix animations broken in scroll areas ([#110](https://github.com/lucasmerlin/hello_egui/pull/110))
