@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.10.1
+
+- update Cargo.toml dependencies
+
 ## 0.10.0
 
 - Add a `tokio` feature, required to use the `async` feature on native

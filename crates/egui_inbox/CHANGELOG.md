@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.14.1
+
+- update Cargo.toml dependencies
+
 ## 0.14.0
 
 - Update egui to 0.37 ([#108](https://github.com/lucasmerlin/hello_egui/pull/108))

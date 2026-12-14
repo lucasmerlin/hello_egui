@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.1
+
+- update Cargo.toml dependencies
+
 ## 0.9.0
 
 - Remove the `_OUTLINE` icon suffixes, which were confusing and did not work as expected ([#111](https://github.com/lucasmerlin/hello_egui/pull/111))
