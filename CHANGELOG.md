@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.15.0
+
+- Release egui_dnd 0.19.0, egui_animation 0.15.0, hello_egui_utils 0.15.0 ([#114](https://github.com/lucasmerlin/hello_egui/pull/114))
+- Update to egui 0.38 ([#113](https://github.com/lucasmerlin/hello_egui/pull/113))
+
 ## 0.14.0
 
 - Update egui to 0.37 ([#108](https://github.com/lucasmerlin/hello_egui/pull/108))

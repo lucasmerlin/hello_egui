@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.10.0
+
+- Update egui to 0.38
+
 ## 0.9.0
 
 - Remove the `_OUTLINE` icon suffixes, which were confusing and did not work as expected ([#111](https://github.com/lucasmerlin/hello_egui/pull/111))

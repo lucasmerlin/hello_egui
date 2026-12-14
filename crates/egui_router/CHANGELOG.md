@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.11.0
+
+- Update egui to 0.38
+
 ## 0.10.0
 
 - Add a `tokio` feature, required to use the `async` feature on native
